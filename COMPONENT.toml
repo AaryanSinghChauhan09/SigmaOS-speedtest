@@ -3,7 +3,7 @@ name = "speedtest"
 id = "sigmaos-speedtest"
 kind = "component"
 license = "GPL-3.0-or-later"
-inspiration = "omacom/speedtest"
+inspiration = "AaryanSinghChauhan09/speedtest"
 
 [component.metadata]
 category = "sigmaos"

@@ -142,7 +142,6 @@ pub fn ping_stats(
 #[cfg(test)]
 mod tests {
     use super::*;
-    use std::io::Write as _;
     use std::net::TcpListener;
     use std::thread;
 

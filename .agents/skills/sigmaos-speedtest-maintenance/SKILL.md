@@ -1,6 +1,6 @@
 ---
 name: sigmaos-speedtest-maintenance
-description: Maintain SigmaOS-speedtest (sigmaos): Maintain SigmaOS-speedtest implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-speedtest (sigmaos): Maintain SigmaOS-speedtest implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-speedtest Maintenance & Parity Skill

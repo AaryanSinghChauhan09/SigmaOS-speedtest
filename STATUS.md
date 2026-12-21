@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -speedtest component
+- **Description:** CLI for sigmaos-speedtest
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `speedtest` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

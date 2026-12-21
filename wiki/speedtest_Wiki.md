@@ -1,6 +1,6 @@
 # SigmaOS-speedtest Component Wiki
 
-SigmaOS SigmaOS-speedtest component
+CLI for sigmaos-speedtest
 
 ## Overview
 

@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-speedtest
-- **Description:** CLI for sigmaos-speedtest
+- **Description:** Network latency and throughput measurement — TCP connect latency and download throughput against a target host
 - **Implementation:** Rust — 2 source file(s), ~308 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
-- **Working tree:** 3 uncommitted change(s)
+- **Last commit:** docs: sync component contract provides and agent status (2026-12-22)
+- **Working tree:** 5 uncommitted change(s)
 
 ## Connection status
 

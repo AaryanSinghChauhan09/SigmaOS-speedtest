@@ -1,10 +1,10 @@
 # SigmaOS-speedtest Component Wiki
 
-CLI for sigmaos-speedtest
+Network latency and throughput measurement — TCP connect latency and download throughput against a target host
 
 ## Overview
 
-SigmaOS-speedtest is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+Network latency and throughput measurement — TCP connect latency and download throughput against a target host . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-speedtest`
 

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** CLI for sigmaos-speedtest
+- **Description:** Network latency and throughput measurement — TCP connect latency and download throughput against a target host
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `speedtest` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

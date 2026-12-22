@@ -6,7 +6,7 @@ CLI for sigmaos-speedtest
 
 SigmaOS-speedtest is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-speedtest`
 
 **Depends on:** (none)
 

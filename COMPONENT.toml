@@ -16,4 +16,4 @@ provides = ["sigmaos-speedtest"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"

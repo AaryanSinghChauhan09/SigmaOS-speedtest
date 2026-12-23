@@ -1,5 +1,5 @@
 [component]
-name = "speedtest"
+name = "SigmaOS-speedtest"
 description = "Network latency and throughput measurement — TCP connect latency and download throughput against a target host"
 id = "sigmaos-speedtest"
 kind = "component"

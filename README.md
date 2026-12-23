@@ -2,9 +2,9 @@
 
 - **Description:** Network latency and throughput measurement — TCP connect latency and download throughput against a target host
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~308 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-speedtest`
 
 ## Quick start
